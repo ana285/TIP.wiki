@@ -2,6 +2,8 @@
 <h1><i>Aplicație desktop - Restaurant Revenue</h1></i>
 <hr>
 <br/>
+
+[[https://github.com/ana285/TIP/blob/master/SW/WebContent/images/Coperta1.jpg|alt=Coperta]]
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;În vederea realizării aplicaţiei Desktop, au fost realizate opt pagini: <br/>
  •	pagina principală - conţine cele mai un colaj al celor mai apreciate preparate din cele patru bucătării;<br/>
  •	pagina de autentificare – permite logarea utilizatorilor pe baza completării unui scurt formular;<br/>
